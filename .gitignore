@@ -1,0 +1,4 @@
+*.jks
+*.keystore
+android/build/
+.DS_Store
