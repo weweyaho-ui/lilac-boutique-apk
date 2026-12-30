@@ -6,8 +6,8 @@
 
 - **تحميل ملف Android APK مباشرةً (v1.0.0 · 1.03 MB):**
   [تحميل LilacBoutique-v1.0.0.apk](https://raw.githubusercontent.com/weweyaho-ui/lilac-boutique-apk/main/LilacBoutique-v1.0.0.apk)
-- **صفحة الإصدار (GitHub Releases):**
-  https://github.com/weweyaho-ui/lilac-boutique-apk/releases/tag/v1.0.0
+- **صفحة المستودع والملفات:**
+  https://github.com/weweyaho-ui/lilac-boutique-apk
 - **تصفح المعاينة المباشرة:**
   `web/index.html`
 
